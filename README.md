@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá! Eu sou Tales Fagundes 👋
 
-<!--
-**talesfagundes/talesfagundes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em automação,
+inteligência artificial e desenvolvimento
+de soluções com LLMs.
 
-Here are some ideas to get you started:
+## 🚀 Áreas de estudo e desenvolvimento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Inteligência Artificial e Agentes de IA
+- Python e integração de APIs
+- Automação de processos
+- RAG e processamento de documentos
+- Modelos de linguagem (LLMs)
+
+## 💻 Projetos
+
+Em breve, meus projetos estarão disponíveis aqui!
+
+## 📫 Contato
+
+- GitHub: talesfagundes
